@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Distributed systems and cloud security. Senior Software Engineer at SAP. Go, Python, Java, Kubernetes, AWS. SAP Security Expert." width="100%">
+  <img src="assets/banner-light.png" alt="Distributed systems and cloud security. Senior Software Engineer at SAP. Rust, Go, Python, Java, Kubernetes, AWS. SAP Security Expert." width="100%">
 </picture>
 
 I'm Daniel, a senior software engineer at SAP in Porto Alegre, Brazil. I work on shared services and libraries, encryption and access management, and test tooling for cloud products.
