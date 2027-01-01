@@ -1,7 +1,7 @@
-<img src="assets/banner.png" alt="I build the layer other developers stand on. Distributed systems and cloud security." width="100%">
+<img src="assets/banner.png" alt="Distributed systems and cloud security. Senior Software Engineer at SAP. Go, Python, Java, Kubernetes, AWS." width="100%">
 
-I'm Daniel, a senior software engineer at SAP in Porto Alegre, Brazil. I work on distributed systems and cloud security: the services, libraries and test tooling that other teams build on.
+I'm Daniel, a senior software engineer at SAP in Porto Alegre, Brazil. I work on shared services and libraries, encryption and access management, and test tooling for cloud products.
 
-**I work with** Go, Python, Java, Kubernetes, AWS and PostgreSQL.
-
-**Find me on** [LinkedIn](https://www.linkedin.com/in/danielcierco)
+- **Security:** [SAP Product Security Skills, Security Expert](https://www.credly.com/badges/d6139303-8780-41c3-86fb-3febf0ad6f14/public_url)
+- **Education:** Bachelor of Computer Science, PUCRS
+- **Career history:** [LinkedIn](https://www.linkedin.com/in/danielcierco)
